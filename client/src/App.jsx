@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import "./App.css";
 
-const API_URL = "https://joblens-mern.onrender.com";
+const API_URL = "https://joblens-mern.onrender.com/api";
 
 // Skill database with alternative names
 const skillDatabase = [
